@@ -1,17 +1,19 @@
-
-/* Final feedback only; the established design and original assets stay in place. */
 .header-social .header-maps svg{width:23px;height:23px}
 .volunteer-intro{font-size:17px;line-height:1.8;color:#c4bfb6;margin:-3px 0 23px;max-width:950px}
 .volunteer-photo-slot{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;padding:24px;text-align:center;border:1px solid #39352f}
 .volunteer-photo-slot span{font:700 22px/1.3 'Roboto Condensed',sans-serif;color:var(--ivory)}
 .volunteer-photo-slot small{font-size:13px;line-height:1.6;color:#aaa49a}
 .final-reviews-preview .review-heading h2{color:var(--ivory);font:700 clamp(46px,5.1vw,72px)/1.1 'Roboto Condensed',sans-serif;letter-spacing:-.7px}
-@media(max-width:760px){.volunteer-intro{font-size:16px}.volunteer-photo-slot{padding:18px}.volunteer-photo-slot span{font-size:20px}.final-reviews-preview .review-heading h2{font-size:clamp(38px,9vw,54px)}}
 
-/* Keep the signature and complete original framing visible in the static portrait. */
-.about-photo-signed{border-radius:20px;background:#060606}.about-photo-signed img{width:100%;height:100%;object-fit:contain;object-position:center}
+@media(max-width:760px){
+ .volunteer-intro{font-size:16px}
+ .volunteer-photo-slot{padding:18px}
+ .volunteer-photo-slot span{font-size:20px}
+ .final-reviews-preview .review-heading h2{font-size:clamp(38px,9vw,54px)}
+}
 
-/* Review revision: typography, framing and the two new philosophy steps. */
+.about-photo-signed{border-radius:20px;background:#060606}
+.about-photo-signed img{width:100%;height:100%;object-fit:contain;object-position:center}
 .philosophy-approved h2{font-size:clamp(32px,3.8vw,52px)}
 .philosophy-approved h2 em{display:inline;font-size:1em;line-height:inherit;text-underline-offset:9px}
 .philosophy-copy .v2-everyday-title{margin-top:27px}
@@ -30,24 +32,39 @@
 .final-reviews-preview .recommendations{padding-top:46px}
 .final-reviews-preview .review-heading{margin-bottom:46px}
 .final-reviews-preview .review-heading h2{font:700 28px/1.1 'Roboto Condensed',sans-serif;letter-spacing:.4px;color:var(--ivory)}
-@media(max-width:1150px){.final-reviews-preview .review-heading h2{font-size:25px}}
-@media(max-width:760px){
-  .philosophy-approved h2{font-size:clamp(30px,6.3vw,46px)}
-  .philosophy-approved .work-step-added p{font-size:17px;line-height:1.7}
-  .about-unified .detail-heading h2{font-size:36px}
-  .activities-heading h2{font-size:36px}
-  .junior-health-note>div+div p{font-size:17px}
-  .final-reviews-preview .recommendations{padding-top:36px}
-  .final-reviews-preview .review-heading{margin-bottom:36px}
-}
-@media(max-width:380px){.final-reviews-preview .review-heading h2{font-size:23px}}
 
-/* Keep short highlighted hero phrases together when they fit on a line. */
+@media(max-width:1150px){
+ .final-reviews-preview .review-heading h2{font-size:25px}
+}
+
+@media(max-width:760px){
+ .philosophy-approved h2{font-size:clamp(30px,6.3vw,46px)}
+ .philosophy-approved .work-step-added p{font-size:17px;line-height:1.7}
+ .about-unified .detail-heading h2{font-size:36px}
+ .activities-heading h2{font-size:36px}
+ .junior-health-note>div+div p{font-size:17px}
+ .final-reviews-preview .recommendations{padding-top:36px}
+ .final-reviews-preview .review-heading{margin-bottom:36px}
+}
+
+@media(max-width:380px){
+ .final-reviews-preview .review-heading h2{font-size:23px}
+}
+
 .audience-detail-page .page-intro h1 em{display:inline-block;max-width:100%}
 .final-reviews-preview .review-heading h2{font-size:36px}
-@media(max-width:1200px){.final-reviews-preview .review-heading h2{font-size:31px}}
-@media(max-width:760px){.final-reviews-preview .review-heading h2{font-size:28px}}
-@media(max-width:380px){.final-reviews-preview .review-heading h2{font-size:25px}}
+
+@media(max-width:1200px){
+ .final-reviews-preview .review-heading h2{font-size:31px}
+}
+
+@media(max-width:760px){
+ .final-reviews-preview .review-heading h2{font-size:28px}
+}
+
+@media(max-width:380px){
+ .final-reviews-preview .review-heading h2{font-size:25px}
+}
 
 @media(max-width:440px){
  .site-header .header-inner{padding-inline:16px;gap:8px}
@@ -56,7 +73,6 @@
  .site-header .brand small{font-size:7px;letter-spacing:.3px}
 }
 
-/* Final review: complete portrait, simpler philosophy text, aligned process columns. */
 .about-photo-signed{height:auto;aspect-ratio:1;align-self:center}
 .about-photo-signed img{width:100%;height:100%;object-fit:contain;object-position:center}
 .philosophy-approved h2 em{text-decoration:none}
@@ -65,8 +81,48 @@
 .detail-steps>li{min-height:352px}
 .detail-steps .detail-step-copy{max-width:none}
 .detail-steps .audience-detail-photo{max-width:352px;justify-self:center;align-self:center}
+
 @media(max-width:760px){
  .about-photo-signed{width:100%;max-width:440px;margin-inline:auto}
  .detail-steps>li{min-height:0}
  .detail-steps .audience-detail-photo{width:100%;max-width:352px;align-self:center;margin-inline:auto}
+}
+
+/* Hero și formular — doar pe mobil */
+@media(max-width:760px){
+ .home-page .hero-copy h1>span{
+  display:inline-block;
+  font:700 clamp(34px,11.8vw,50px)/1.08 'Roboto Condensed','Arial Narrow',sans-serif;
+  letter-spacing:-.6px;
+  -webkit-text-stroke:0;
+  text-shadow:0 3px 3px #000,0 6px 10px #000b;
+  white-space:nowrap;
+ }
+
+ .home-page .lead-card h2{
+  font:700 clamp(32px,9vw,38px)/1.08 'Roboto Condensed','Arial Narrow',sans-serif;
+  letter-spacing:-.6px;
+  -webkit-text-stroke:0;
+ }
+
+ .home-page .lead-form .button{
+  font-size:24px;
+  line-height:1.25;
+  min-height:56px;
+ }
+}
+
+/* Corecția pentru ecranele de 320 px */
+@media(max-width:340px){
+ .home-page .hero-copy h1 .hero-v2-em{
+  font:700 clamp(34px,11.8vw,50px)/1.08 'Roboto Condensed','Arial Narrow',sans-serif;
+  letter-spacing:-.6px;
+  -webkit-text-stroke:0;
+  white-space:nowrap;
+  text-shadow:0 3px 3px #000,0 6px 10px #000b;
+ }
+
+ .home-page .lead-card h2{
+  font-size:30px;
+ }
 }
