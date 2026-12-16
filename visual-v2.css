@@ -1,0 +1,12 @@
+
+/* Scoped copy fitting in the isolated visual preview. Existing layout and style files are preserved. */
+.home-page .hero-copy h1 .hero-v2-em{display:inline-block;font:700 clamp(52px,5.55vw,80px)/1.07 'Roboto Condensed','Arial Narrow',sans-serif;letter-spacing:-.7px;color:var(--orange);margin-top:9px;text-shadow:0 6px 3px #000,0 12px 16px #000,0 0 34px #000c}
+.v2-everyday-title{font:700 29px/1.2 'Roboto Condensed',sans-serif;margin-top:27px;color:var(--ivory)}
+.philosophy-approved p.philosophy-details{font-size:19px;line-height:1.75;margin-top:22px}
+.home-page #antrenamente .section-heading .section-intro{font-size:18px;line-height:1.7;margin-top:18px;max-width:850px}
+.v2-benefit-notes{display:grid;gap:9px;list-style:none;margin:23px 0 0;padding:0;font:400 17px/1.6 'Noto Sans',sans-serif;color:var(--ivory)}
+.v2-benefit-notes li{border-left:3px solid var(--orange);padding-left:14px}
+.detail-benefits .v2-milestone,.adult-quick-steps .v2-milestone{font-size:16px;line-height:1.7;color:#9e480e;margin-top:15px;font-weight:700}
+.v2-last-milestone{font:700 24px/1.4 'Roboto Condensed',sans-serif;color:var(--orange);text-align:center;margin:30px auto 0}
+.v2-qualifier{font:400 14px/1.7 'Noto Sans',sans-serif;color:#c8c6bd;margin:22px auto 0;max-width:900px}
+@media(max-width:760px){.home-page .hero-copy h1 .hero-v2-em{font-size:clamp(42px,10.4vw,70px)}.home-page .hero-copy h1{font-size:clamp(30px,7vw,46px)}.philosophy-approved p.philosophy-details{font-size:17px}.v2-benefit-notes{font-size:16px}.v2-everyday-title{font-size:25px}}

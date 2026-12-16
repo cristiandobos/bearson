@@ -1,0 +1,19 @@
+ALEX URSU — WEBSITE STATIC PENTRU GITHUB PAGES
+
+1. Dezarhivează arhiva.
+2. Încarcă în rădăcina repository-ului TOT conținutul extras: index.html, celelalte fișiere, directorul assets și directorul joc. Nu încărca arhiva ZIP ca site.
+3. index.html trebuie să fie direct în rădăcină, nu într-un folder suplimentar.
+4. Pentru GitHub Pages: Settings > Pages > Deploy from a branch > main > / (root) > Save.
+
+Site-ul include paginile, galeriile cu fotografiile originale și cele trei jocuri. Nu are nevoie de instalare sau compilare.
+
+DE COMPLETAT ÎNAINTE DE LANSAREA FINALĂ:
+- Numărul WhatsApp este încă provizoriu: +70777777777. Apare în paginile HTML și în joc/index.html. Caută 70777777777 în fișiere și înlocuiește cu numărul real, fără plus în adresele wa.me.
+- Paginile păstrează deocamdată noindex pentru versiunea de verificare. Indexarea poate fi activată la lansare.
+
+
+VERSIUNE OPTIMIZATĂ:
+Imaginile sunt comprimate pentru web la aceleași dimensiuni în pixeli, fără regenerare sau decupare. Designul, conținutul, galeriile și jocurile sunt păstrate.
+
+ACTUALIZARE 16 DECEMBRIE 2026:
+Fotografiile noi sunt adăugate la voluntariat și alergare; imaginea de la Observăm schimbările este înlocuită. Textul despre rolul de ambasador este inclus în Despre mine. Logo-ul este SVG vectorial, fără textul inferior din emblemă.

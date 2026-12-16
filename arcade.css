@@ -1,0 +1,26 @@
+
+.arcade-invitation{padding:0 0 clamp(36px,5vw,64px);scroll-margin-top:30px}.arcade-banner{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 260px;align-items:center;gap:24px;padding:34px 42px;border-radius:20px;background:#171717;color:var(--ivory);overflow:hidden}.arcade-copy{position:relative;z-index:1}.arcade-copy .eyebrow{margin-bottom:12px;font-size:14px}.arcade-copy h2{font-size:clamp(32px,3.1vw,46px);line-height:1.08;max-width:780px}.arcade-lead{font-size:clamp(18px,1.8vw,23px);margin-top:14px;line-height:1.5}.arcade-games{font-size:16px;color:#c6bfb5;margin:8px 0 23px}.arcade-games span{padding-inline:6px;color:var(--orange)}.arcade-open{font-family:'Roboto Condensed',sans-serif;font-size:24px;min-height:58px;padding:13px 27px;border-radius:12px;transition:transform .2s,background .2s,box-shadow .2s}.arcade-open:hover{transform:translateY(-2px);box-shadow:0 8px 24px #0006}.arcade-mascot{position:relative;width:260px;height:286px;isolation:isolate;transition:transform .25s}.arcade-banner:hover .arcade-mascot{transform:translateY(-4px)}.arcade-mascot:before{content:'';position:absolute;inset:-22% -44% -14%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 48%,#f47a205c 0%,#f47a2036 30%,#f47a2018 40%,transparent 65%)}.arcade-mascot svg{display:block;width:100%;height:100%}.arcade-mascot img{position:absolute;left:30%;top:0;width:40%;height:auto;filter:drop-shadow(0 4px 5px #0006)}
+.arcade-dialog{width:min(1040px,calc(100vw - 32px));height:min(900px,calc(100dvh - 32px));max-width:none;max-height:none;padding:0;border:1px solid #4d453c;border-radius:18px;background:#111110;color:var(--ivory);overflow:hidden;box-shadow:0 24px 100px #0009}.arcade-dialog[open]{display:flex;flex-direction:column}.arcade-dialog::backdrop{background:#000c;backdrop-filter:blur(5px)}.arcade-dialog-bar{display:flex;flex:none;align-items:center;justify-content:space-between;gap:12px;min-height:60px;padding:8px 20px;border-bottom:1px solid #373633}.arcade-dialog-bar>span{font-family:'Roboto Condensed',sans-serif;font-size:18px;letter-spacing:.5px;color:var(--orange)}.arcade-close{display:flex;gap:12px;align-items:center;background:#242321;border:1px solid #665849;border-radius:9px;padding:6px 14px;font-weight:700;font-size:16px;min-height:44px}.arcade-close span{font-size:27px;line-height:1}.arcade-close:hover{background:#3c2b1e;border-color:var(--orange)}.arcade-frame-slot{flex:1;min-height:0}.arcade-frame-slot iframe{display:block;width:100%;height:100%;border:0;background:#111110}.arcade-is-open{overflow:hidden}
+@media(max-width:760px){.arcade-banner{grid-template-columns:minmax(0,1fr) 190px;padding:28px;gap:12px}.arcade-mascot{width:190px;height:240px}.arcade-mascot img{top:5%}.arcade-games{font-size:14px}.arcade-copy h2{font-size:34px}}
+@media(max-width:550px){.arcade-banner{display:block;padding:26px 22px}.arcade-copy h2{max-width:100%;font-size:34px}.arcade-lead{font-size:18px}.arcade-games{font-size:14px;margin-bottom:20px;max-width:100%}.arcade-mascot{width:180px;height:215px;margin:20px auto -8px}.arcade-mascot img{top:2%}.arcade-open{width:100%;font-size:23px}.arcade-dialog{width:100vw;height:100dvh;margin:0;border:0;border-radius:0}.arcade-dialog-bar{padding:7px 12px;min-height:58px}.arcade-dialog-bar>span{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.arcade-banner:hover .arcade-mascot,.arcade-open:hover{transform:none}}
+
+/* A little training energy in the desktop invitation, using the approved face. */
+.arcade-banner{isolation:isolate}
+.arcade-mascot{z-index:1}
+.arcade-mascot:before{transition:opacity .25s,transform .25s;filter:blur(16px)}
+@media(min-width:761px){
+ .arcade-banner{grid-template-columns:minmax(0,1fr) 300px;padding-block:32px;gap:24px}
+ .arcade-mascot{width:300px;height:330px;left:-32px}
+ .arcade-banner:hover .arcade-mascot{transform:none}
+}
+@media(min-width:761px) and (hover:hover) and (pointer:fine){
+ .arcade-mascot:hover{animation:alex-effort-wobble .65s ease-in-out 1}
+ .arcade-mascot:hover .mascot-lift,.arcade-banner:focus-within .mascot-lift{animation:alex-dumbbell-lift .8s ease-in-out 2}
+ .arcade-mascot:hover img{animation:alex-effort-nod .8s ease-in-out 2;transform-origin:50% 85%}
+ .arcade-mascot:hover:before,.arcade-banner:focus-within .arcade-mascot:before{opacity:1;transform:scale(1.15);background:radial-gradient(ellipse at 50% 48%,#f47a2066 0%,#f47a203d 30%,#f47a201b 40%,transparent 65%)}
+}
+@keyframes alex-effort-wobble{0%,100%{transform:translateY(0) rotate(0)}20%{transform:translateY(-2px) rotate(-1.2deg)}40%{transform:translateY(-3px) rotate(1.2deg)}60%{transform:translateY(-2px) rotate(-.8deg)}80%{transform:translateY(-1px) rotate(.7deg)}}
+@keyframes alex-dumbbell-lift{0%,100%{transform:translateY(0)}40%,60%{transform:translateY(-8px)}}
+@keyframes alex-effort-nod{0%,100%{transform:rotate(0)}45%{transform:rotate(-2deg)}}
+@media(prefers-reduced-motion:reduce){.arcade-mascot:hover,.arcade-mascot:hover img,.mascot-lift{animation:none!important}.arcade-mascot:hover:before,.arcade-banner:focus-within .arcade-mascot:before{transform:none}}

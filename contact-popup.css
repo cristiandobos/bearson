@@ -1,0 +1,16 @@
+.contact-popup-is-open{overflow:hidden}
+.contact-dialog{position:fixed;width:min(510px,calc(100vw - 32px));max-width:none;max-height:calc(100dvh - 32px);padding:62px 32px 28px;border:1px solid #625144;border-radius:20px;background:#171717;color:var(--ivory);box-shadow:0 20px 90px #000b;overflow:auto;overscroll-behavior:contain}
+.contact-dialog::backdrop{background:#000b;backdrop-filter:blur(5px)}
+.contact-dialog-close{position:absolute;top:12px;right:14px;display:flex;align-items:center;justify-content:center;gap:10px;min-height:42px;padding:5px 12px;background:#292623;border:1px solid #6c5b4a;border-radius:8px;font-size:15px;font-weight:700}
+.contact-dialog-close span{font-size:26px;line-height:1}
+.contact-dialog-close:hover{background:#3b2b1e;border-color:var(--orange)}
+.contact-dialog .eyebrow{font-size:13px;margin-bottom:12px;letter-spacing:1px}
+.contact-dialog h2{font-size:45px;line-height:1.1}
+.contact-dialog .lead-intro{font-size:17px;margin-top:12px}
+.contact-dialog .lead-form{margin-top:25px}
+.contact-dialog .lead-form label{font-size:16px}
+.contact-dialog .lead-form input{height:49px;font-size:16px}
+.contact-dialog .lead-form .button{min-height:54px;border-radius:8px;font-size:21px}
+.contact-dialog .form-delivery-note{font-size:13px;line-height:1.7}
+.contact-dialog .form-status{font-size:14px}
+@media(max-width:420px){.contact-dialog{padding:62px 23px 24px;width:calc(100vw - 24px);max-height:calc(100dvh - 24px)}.contact-dialog h2{font-size:40px}.contact-dialog .eyebrow{font-size:12px}.contact-dialog .lead-intro{font-size:16px}}

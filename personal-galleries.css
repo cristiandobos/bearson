@@ -1,0 +1,44 @@
+.personal-activities{padding-block:64px;background:#111110;color:var(--ivory)}
+.activities-heading{max-width:950px;margin-bottom:44px}
+.activities-heading .eyebrow{margin-bottom:16px}
+.activities-heading h2{font-size:clamp(36px,3.8vw,54px);line-height:1.12}
+.activities-heading>p:last-child{font-size:18px;line-height:1.8;color:#c4bfb6;margin-top:23px}
+.personal-activity+.personal-activity{margin-top:42px;padding-top:34px;border-top:1px solid #38352f}
+.personal-activity-heading{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:21px}
+.personal-activity-heading h3{font-size:34px;line-height:1.15;color:var(--orange)}
+.personal-activity-heading p{font-size:16px;color:#bdb7ad}
+.personal-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.personal-gallery figure{margin:0;border-radius:18px;aspect-ratio:1;overflow:hidden;background:#191918}
+.personal-gallery figure img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .3s}
+.personal-gallery figure:hover img{transform:scale(1.02)}
+@media(max-width:760px){.personal-activities{padding-block:46px}.activities-heading{margin-bottom:34px}.activities-heading h2{font-size:38px}.personal-activity-heading{display:block}.personal-activity-heading h3{font-size:30px}.personal-activity-heading p{margin-top:9px}.personal-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.personal-activity+.personal-activity{margin-top:30px;padding-top:27px}}
+@media(prefers-reduced-motion:reduce){.personal-gallery figure img{transition:none}.personal-gallery figure:hover img{transform:none}}
+
+.personal-gallery figure>a{display:block;width:100%;height:100%;border-radius:inherit}.personal-gallery figure>a:focus-visible{outline:3px solid var(--orange);outline-offset:-4px}
+
+/* Same square frames, four on desktop and one on mobile, with native swipe. */
+.personal-carousel{position:relative;min-width:0}
+.personal-carousel .carousel-track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 54px)/4);grid-template-columns:none;gap:18px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:1px}
+.carousel-track::-webkit-scrollbar{display:none}
+.carousel-track>figure{scroll-snap-align:start;scroll-snap-stop:always;min-width:0;width:100%;aspect-ratio:1}
+.personal-carousel .carousel-track img{object-fit:cover;object-position:50% 40%}
+.carousel-track img[src$="alergare-01.webp"]{object-position:center 55%}
+.carousel-track img[src$="alergare-02.webp"]{object-position:center 58%}
+.carousel-track img[src$="alergare-03.webp"]{object-position:center 52%}
+.carousel-track img[src$="alergare-07.webp"]{object-position:center 65%}
+.carousel-track img[src$="bicicleta-02.webp"]{object-position:center 25%}
+.carousel-track img[src$="bicicleta-04.webp"]{object-position:center 25%}
+.carousel-track img[src$="bicicleta-07.webp"]{object-position:center 30%}
+.carousel-controls{display:flex;justify-content:flex-end;gap:10px;margin-top:16px}
+.carousel-button{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;min-width:46px;border:1px solid #6c5a49;border-radius:50%;background:#1b1916;color:var(--ivory);font-size:27px;line-height:1;transition:background .2s,border-color .2s}
+.carousel-button:hover:not(:disabled){background:var(--orange);border-color:var(--orange);color:var(--black)}
+.carousel-button:disabled{opacity:.3;cursor:default}
+@media(max-width:760px){
+ .personal-carousel .carousel-track{grid-auto-columns:100%;gap:16px}
+ .carousel-controls{margin-top:14px}
+}
+
+/* Preserve the entire helmet and hairline in the cycling portraits. */
+.carousel-track img[src$="bicicleta-02.webp"],.carousel-track img[src$="bicicleta-03.webp"]{object-position:center top}
+
+.carousel-track img[src$="voluntariat-06.webp"]{object-position:center 20%}
